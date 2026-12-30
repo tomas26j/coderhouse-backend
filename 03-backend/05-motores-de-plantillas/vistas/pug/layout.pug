@@ -1,0 +1,13 @@
+doctype html
+html(lang='es')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    title #{titulo} · #{motor}
+    link(rel='stylesheet' href='/estilos.css')
+  body
+    nav
+      a(href='/') Cargar producto
+      a(href='/productos') Ver productos
+    h1= titulo
+    block contenido

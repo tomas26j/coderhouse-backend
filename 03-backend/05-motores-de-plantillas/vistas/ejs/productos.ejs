@@ -1,0 +1,15 @@
+<%- include('cabecera') %>
+<% if (hayProductos) { %>
+<table>
+    <thead><tr><th>Nombre</th><th>Precio</th><th>Imagen</th></tr></thead>
+    <tbody>
+        <% productos.forEach(({ title, price, thumbnail }) => { %>
+        <tr><td><%= title %></td><td>$<%= price %></td><td><img src="<%= thumbnail %>" alt="<%= title %>"></td></tr>
+        <% }) %>
+    </tbody>
+</table>
+<% } else { %>
+<p>Todavía no hay productos cargados.</p>
+<% } %>
+</body>
+</html>

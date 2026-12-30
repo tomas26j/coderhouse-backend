@@ -1,0 +1,19 @@
+extends layout
+
+block contenido
+  if hayProductos
+    table
+      thead
+        tr
+          th Nombre
+          th Precio
+          th Imagen
+      tbody
+        each producto in productos
+          tr
+            td= producto.title
+            td $#{producto.price}
+            td
+              img(src=producto.thumbnail alt=producto.title)
+  else
+    p Todavía no hay productos cargados.

@@ -11,7 +11,7 @@ Entregas y proyectos de los cursos de Coderhouse que hice en 2022.
 | [`03-backend/02-manejo-de-archivos`](03-backend/02-manejo-de-archivos/) | Manejo de archivos | `Container` sobre `fs` |
 | [`03-backend/03-servidor-express`](03-backend/03-servidor-express/) | Servidor con Express | Endpoints de productos |
 | [`03-backend/04-api-rest`](03-backend/04-api-rest/) | API REST y Router | CRUD de productos en memoria y formulario HTML |
-| [`03-backend/05-motores-de-plantillas`](03-backend/05-motores-de-plantillas/) | Motores de plantillas | Configuración de dependencias para EJS y Handlebars |
+| [`03-backend/05-motores-de-plantillas`](03-backend/05-motores-de-plantillas/) | Motores de plantillas | Carga y listado de productos con Handlebars, EJS y Pug |
 
 ## SQL: taller de detailing
 
